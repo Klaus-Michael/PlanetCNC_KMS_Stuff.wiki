@@ -1,0 +1,21 @@
+This is a more or less unsorted list of things that I regularly look up. Maybe its usefull to somebody else as well.
+
+## Allwys look in the PlanetCNC_TNG_GCode.pdf first, its located in the Doc folder of you Planet CNC installation!!
+
+
+
+### Usefull Links
+* Support Forum: https://www.cnczone.com/forums/planetcnc/
+* Adding Toolbar Buttons: https://planet-cnc.com/adding-user-toolbar-buttons-planetcnc-tng-software/
+
+
+### MDI&scripting Commands
+* =cmdlist() shows all available paths to the Menue items, usefull if you want to make custom buttons etc..
+* (print, your text)  prints "your text" in the output windows
+
+### GCodes
+
+* M62 P Q     P outpout number, Q0 = off, Q1 = on
+* M63 P Q [E]    P outpout number, Q frequency, E duty cycle
+* M63 P R    P outpout number, R RCServo Postion (0-100%) 
+
