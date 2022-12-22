@@ -19,3 +19,10 @@ This is a more or less unsorted list of things that I regularly look up. Maybe i
 * M63 P Q [E]    P outpout number, Q frequency, E duty cycle
 * M63 P R    P outpout number, R RCServo Postion (0-100%) 
 
+### Broken file dialog on lubuntu
+OS file dialogs are not working correctly and the tng version is shown which is a bare minimum. Original PlanetCNC tries to use either zenity or kdialog. The call to zenity seems to be broken in Lubuntu 22.04.1 LTS (Jammy Jellyfish) 64 Bit and kdialog is not installed by default.
+check if kdialog is installed. if not install it:
+sudo apt install kdialog 
+restart PlanetCNC 
+dialogs should not work.
+
