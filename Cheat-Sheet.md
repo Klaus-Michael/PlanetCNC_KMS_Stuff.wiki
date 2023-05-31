@@ -7,6 +7,7 @@ This is a more or less unsorted list of things that I regularly look up. Maybe i
 ### Usefull Links
 * Support Forum: https://www.cnczone.com/forums/planetcnc/
 * Adding Toolbar Buttons: https://planet-cnc.com/adding-user-toolbar-buttons-planetcnc-tng-software/
+* MODBUS communication with FULING VFD DZB300 https://www.cnczone.com/forums/planetcnc/442788-software.html
 
 
 ### MDI&scripting Commands
