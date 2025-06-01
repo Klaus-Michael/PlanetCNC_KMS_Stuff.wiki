@@ -11,7 +11,7 @@ This is a more or less unsorted list of things that I regularly look up. Maybe i
 
 
 ### MDI&scripting Commands
-* =cmdlist() shows all available paths to the Menue items, usefull if you want to make custom buttons etc..
+* =cmd_list() shows all available paths to the Menue items, usefull if you want to make custom buttons etc..
 * (print, your text)  prints "your text" in the output windows
 
 ### GCodes
